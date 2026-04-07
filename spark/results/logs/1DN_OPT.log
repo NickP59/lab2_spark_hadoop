@@ -1,0 +1,7 @@
+2026-04-07 17:20:20,932 - INFO - === 1DN_OPT ===
+2026-04-07 17:20:29,505 - INFO - Read time: 5.18 sec
+2026-04-07 17:20:31,792 - INFO - Caching completed
+2026-04-07 17:20:32,976 - INFO - Transform time: 1.18 sec
+2026-04-07 17:20:32,977 - INFO - Total time: 8.65 sec
+2026-04-07 17:20:32,978 - INFO - RAM: 59.50 MB
+2026-04-07 17:20:33,179 - INFO - Closing down clientserver connection

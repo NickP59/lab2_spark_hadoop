@@ -1,0 +1,8 @@
+2026-04-07 17:20:09,216 - INFO - === 1DN_BASE ===
+2026-04-07 17:20:17,882 - INFO - Rows: 114000
+2026-04-07 17:20:17,883 - INFO - Read time: 5.67 sec
+2026-04-07 17:20:18,090 - INFO - Execution Plan:
+2026-04-07 17:20:19,602 - INFO - Transform time: 1.72
+2026-04-07 17:20:19,603 - INFO - Total time: 7.39
+2026-04-07 17:20:19,604 - INFO - RAM: 54.01 MB
+2026-04-07 17:20:20,090 - INFO - Closing down clientserver connection

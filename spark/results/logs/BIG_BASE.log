@@ -1,0 +1,8 @@
+2026-04-07 17:21:51,386 - INFO - === BIG_BASE ===
+2026-04-07 17:22:05,101 - INFO - Rows: 2280000
+2026-04-07 17:22:05,102 - INFO - Read time: 10.24 sec
+2026-04-07 17:22:05,309 - INFO - Execution Plan:
+2026-04-07 17:22:08,837 - INFO - Transform time: 3.73
+2026-04-07 17:22:08,838 - INFO - Total time: 13.97
+2026-04-07 17:22:08,839 - INFO - RAM: 49.67 MB
+2026-04-07 17:22:09,149 - INFO - Closing down clientserver connection

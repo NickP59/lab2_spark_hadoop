@@ -1,0 +1,7 @@
+2026-04-07 17:22:10,176 - INFO - === BIG_OPT ===
+2026-04-07 17:22:21,033 - INFO - Read time: 7.38 sec
+2026-04-07 17:22:32,371 - INFO - Caching completed
+2026-04-07 17:22:34,066 - INFO - Transform time: 1.69 sec
+2026-04-07 17:22:34,067 - INFO - Total time: 20.41 sec
+2026-04-07 17:22:34,068 - INFO - RAM: 34.55 MB
+2026-04-07 17:22:34,544 - INFO - Closing down clientserver connection

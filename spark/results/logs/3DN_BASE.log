@@ -1,0 +1,8 @@
+2026-04-07 17:21:00,395 - INFO - === 3DN_BASE ===
+2026-04-07 17:21:11,233 - INFO - Rows: 114000
+2026-04-07 17:21:11,234 - INFO - Read time: 6.96 sec
+2026-04-07 17:21:11,442 - INFO - Execution Plan:
+2026-04-07 17:21:13,063 - INFO - Transform time: 1.83
+2026-04-07 17:21:13,064 - INFO - Total time: 8.79
+2026-04-07 17:21:13,066 - INFO - RAM: 52.31 MB
+2026-04-07 17:21:13,637 - INFO - Closing down clientserver connection

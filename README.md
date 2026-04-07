@@ -190,4 +190,5 @@
 ## Как запустить
 
 ```bash
+python generate_big_dataset.py
 make all
